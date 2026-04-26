@@ -1,0 +1,95 @@
+
+.fatigue-gauge {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 24px;
+}
+
+.gauge-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.gauge-label {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.gauge-score {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.gauge-track {
+  position: relative;
+  height: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  margin-bottom: 8px;
+}
+
+.gauge-zones {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+.zone {
+  height: 100%;
+}
+
+.zone-low {
+  width: 33.33%;
+  background: linear-gradient(to right, rgba(74, 222, 128, 0.16), rgba(74, 222, 128, 0.04));
+}
+
+.zone-medium {
+  width: 33.33%;
+  background: linear-gradient(to right, rgba(250, 204, 21, 0.18), rgba(250, 204, 21, 0.04));
+}
+
+.zone-high {
+  width: 33.34%;
+  background: linear-gradient(to right, rgba(248, 113, 113, 0.18), rgba(248, 113, 113, 0.06));
+}
+
+.gauge-fill {
+  position: absolute;
+  height: 100%;
+  background: linear-gradient(to right, #4ade80, #facc15, #f87171);
+  border-radius: 8px;
+  transition: width 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 1;
+}
+
+.gauge-needle {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 3px;
+  height: 22px;
+  background: white;
+  border-radius: 2px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.8);
+  transition: left 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 2;
+}
+
+.gauge-markers {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}

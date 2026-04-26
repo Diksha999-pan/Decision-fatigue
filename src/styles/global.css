@@ -1,0 +1,69 @@
+/* src/styles/global.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* === Color Palette === */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #0f0f18;
+  --card-bg: #13131f;
+  --border: #1e1e30;
+  --border-hover: #2a2a45;
+
+  --text-primary: #f0f0ff;
+  --text-secondary: #9999bb;
+  --text-muted: #5a5a7a;
+
+  --accent: #818cf8;
+  --accent-dim: #818cf81a;
+
+  --slider-track: #1a1a2e;
+  --ring-bg: #1a1a2e;
+
+  /* === Typography === */
+  --font-display: 'Syne', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-body: 'Syne', sans-serif;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: radial-gradient(circle at 20% 20%, #1e1b4b, #020617);
+  color: #ffffff;
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+}
+
+button {
+  font-family: var(--font-display);
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 3px; }
+
+/* Selection */
+::selection { background: var(--accent-dim); color: var(--accent); }
